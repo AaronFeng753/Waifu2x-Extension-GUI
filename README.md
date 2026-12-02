@@ -56,6 +56,7 @@ Built-in super-resolution engines:
 Waifu2x-caffe / Waifu2x-converter / Waifu2x-ncnn-vulkan
 SRMD-ncnn-vulkan / RealSR-ncnn-vulkan / Anime4KCPP / SRMD-CUDA
 RealESRGAN-NCNN-Vulkan / Real-CUGAN-ncnn-vulkan / RTX Super Resolution
+HAT-NCNN-Vulkan (Hybrid Attention Transformer)
 
 Built-in Video frame interpolation algorithms:
 RIFE / CAIN / DAIN / IFRNet
@@ -77,17 +78,17 @@ IFRNet-ncnn-vulkan
 
 # [Samples👀](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/tree/master/Samples/)
 
-### [➡Comparison(3D Real-life)](https://imgsli.com/NjQ4NzY)
+### Comparison (3D Real-life)
 #### [Photo by Jonatan Pie on Unsplash](https://unsplash.com/photos/Yv9WbjBgZXY)
 ![Comparison](/Samples/image/Comparison_3D_Real-life.png)
 
-### [➡Comparison(2D Anime)](https://imgsli.com/MjUyNDAx)
+### Comparison (2D Anime)
 ![Comparison](/Samples/image/Comparison.jpg)
 
 #### Original 2D Anime Image 480x300:
 ![Original Imgae](/Samples/image/Original_[480x300].jpg)
 
-#### After 4x Upscale, Denoise and JPG compression 1920x1200: [🔗Comparison](https://imgsli.com/MjUyNDA0)
+#### After 4x Upscale, Denoise and JPG compression 1920x1200: 
 ![Scaled Imgae](/Samples/image/Waifu2x_4x_[1920x1200].jpg)
 
 #### Original GIF 500 x 372:
@@ -150,6 +151,7 @@ In conclusion, we won't collect any data from you.
 - Gifsicle: https://www.lcdf.org/gifsicle/
 - GIMP: https://www.gimp.org/
 - GNU Wget: https://www.gnu.org/software/wget/
+- HAT - Hybrid Attention Transformer for Image Restoration: https://github.com/XPixelGroup/HAT
 - IFRNet: https://github.com/ltkong218/IFRNet
 - ifrnet-ncnn-vulkan: https://github.com/nihui/ifrnet-ncnn-vulkan
 - ImageMagick: http://www.imagemagick.org/
