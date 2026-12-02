@@ -4,6 +4,24 @@
 
 #### [💾Latest stable release](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/latest)
 ---
+## v3.144.01
+- NEW Upscaling Engine: HAT-NCNN-Vulkan.
+- * Next-Level Photo Upscaling with Transformer Models, Cleaner and Sharper than ESRGAN.
+- * Enable it in [Lab]. HAT works with pictures only for now.
+- New language pack: Korean.
+- NEW Feature: Output file Rename settings.
+- * Create custom output filenames from items such as sequence number, engine, and quality.
+- * Find it in the [Output Folder] section, next to the View Output Folder button.
+- [Pre-processing Boost] can now be used with [Turbo Video] in all supported workflows.
+- * This removes one lossy intermediate step and reduces quality loss.
+- The interface is more compact and better suited to laptop screens.
+- * Tabs are now in a left sidebar, [Turbo Video] and experimental features are grouped under the new [Lab] tab.
+- Fixed: Single-pass Turbo Video could output an incorrect frame rate.
+- Fixed: Turbo Video did not always report errors while checking frame rate or preparing video data. It now stops clearly instead of producing unreliable output.
+- Fixed: A frame-interpolation run with no frames and other fatal video errors could be treated as a fallback or report incorrect progress. They now fail clearly.
+- Fixed: [Pre-processing Boost] with [Turbo Video] could occasionally fail or reuse stale cache. [Speed Boost] could also cause an unnecessary fallback.
+- Fixed: Processing could fail when the output folder was an existing drive root.
+---
 ## v3.143.01
 - New feature: [Turbo Video], faster video upscaling and frame interpolation, on the Misc tab.
 - A new [Chain Mode] selector is available when [Turbo Video] is enabled.
